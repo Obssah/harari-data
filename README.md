@@ -2,9 +2,8 @@
 
 Filled workbooks and recordings for the [Harari Dictionary](https://github.com/Obssah/dictionary).
 
-> **Stop: do not add Harari words or recordings while this repository is public.**
-> Anything added can be copied at once, and contributors could not take it back.
-> The owner makes it private in GitHub: **Settings → General → Danger Zone → Change visibility**.
+> **This repository is public for now.** The owner will make it private later.
+> Until then, anyone can copy what is added here, and it cannot be taken back. Tell contributors this before they agree.
 
 ## What is here
 

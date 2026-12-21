@@ -38,8 +38,9 @@ Agreed amount, or "none": ______________________________
 
 - I can withdraw my voice at any time by writing to: ______________________________
 - The project removes it from the next version within ______ days.
+- While the project's data is public on the internet, others may already have copied it.
 - Copies already on people's phones may stay there until they update.
-- Words can be withdrawn at any time before they are published.
+- Words can be withdrawn at any time before they are published. Adding them to a public page counts as publishing.
 
 ## Signature
 

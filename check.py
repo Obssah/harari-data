@@ -65,10 +65,8 @@ def main():
 
     private = is_private()
     if private is None: print("Note: could not see whether this repository is private.")
-    if private is False:
-        print("Warning: this repository is PUBLIC. Make it private before adding Harari.")
-        if recordings or cells(WORKBOOK) != cells(MAIN / "content" / "templates" / "harari-content-template.xlsx"):
-            problems.insert(0, "Harari data is in a PUBLIC repository. If you have not pushed yet, do not push. Otherwise make it private now.")
+    if private is False and (recordings or cells(WORKBOOK) != cells(MAIN / "content" / "templates" / "harari-content-template.xlsx")):
+        print("Note: this repository is public, so anyone can copy the Harari in it.")
 
     print("\n".join(problems + [f"{total} rows, {approved} approved, {len(recordings)} recordings, {len(problems)} problems"]))
     return bool(problems)
