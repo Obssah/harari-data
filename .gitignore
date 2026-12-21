@@ -1,0 +1,7 @@
+.tools/
+__pycache__/
+~$*.xlsx
+.DS_Store
+*.key
+packs/
+consent/signed/
