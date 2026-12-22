@@ -9,6 +9,7 @@ Filled workbooks and recordings for the [Harari Dictionary](https://github.com/O
 
 | Item | About |
 |---|---|
+| [start/](start/README.md) | **Begin here:** invitations and the first meeting |
 | `harari-content.xlsx` | The workbook to fill in. Every Harari cell is still empty |
 | [recordings/](recordings/README.md) | Voice recordings, as WAV files |
 | [consent/](consent/README.md) | The consent form to translate, sign and keep |

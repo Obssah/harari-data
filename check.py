@@ -57,10 +57,10 @@ def main():
 
     problems, total, approved = validate.check(WORKBOOK)
     problems = [str(p) for p in problems]
-    recordings = sorted(p for p in (HERE / "recordings").rglob("*") if p.is_file() and p.name != "README.md")
+    recordings, bad = audio.collect(HERE / "recordings")
+    problems += bad
     ready = approved_ids(WORKBOOK)
     for path in recordings:
-        problems += audio.check(path)
         if path.name.split("_")[0] not in ready: problems.append(f"{path.name}: its row is not approved yet")
 
     private = is_private()
