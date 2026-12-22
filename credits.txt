@@ -1,0 +1,3 @@
+# Names to thank in the app, one on each line.
+# Only people who ticked "Show my name" on the consent form, written exactly as they wrote it.
+# Everyone can read this. No phone numbers, addresses or form numbers.

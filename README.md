@@ -13,6 +13,7 @@ Filled workbooks and recordings for the [Harari Dictionary](https://github.com/O
 | `harari-content.xlsx` | The workbook to fill in. Every Harari cell is still empty |
 | [recordings/](recordings/README.md) | Voice recordings, as WAV files |
 | [consent/](consent/README.md) | The consent form to translate, sign and keep |
+| [credits.txt](credits.txt) | Names to thank in the app, only of people who want it |
 | `check.py` | Checks the workbook and the recordings |
 
 ## Rules
