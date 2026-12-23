@@ -41,13 +41,10 @@ def cells(path):
 
 
 def approved_ids(path):
-    ids = set()
-    for sheet in openpyxl.load_workbook(path, read_only=True):
-        rows = sheet.iter_rows(values_only=True)
-        head = list(next(rows, ()))
-        if "id" in head and "harari_status" in head:
-            ids |= {r[head.index("id")] for r in rows if r[head.index("harari_status")] == "approved"}
-    return ids
+    import validate
+
+    book = openpyxl.load_workbook(path, read_only=True)
+    return {row["id"] for name in validate.SHEETS if name in book.sheetnames for _, row, _ in validate.read(book[name], name) if row["harari_status"] == "approved"}
 
 
 def main():
@@ -68,7 +65,9 @@ def main():
     if private is False and (recordings or cells(WORKBOOK) != cells(MAIN / "content" / "templates" / "harari-content-template.xlsx")):
         print("Note: this repository is public, so anyone can copy the Harari in it.")
 
-    print("\n".join(problems + [f"{total} rows, {approved} approved, {len(recordings)} recordings, {len(problems)} problems"]))
+    notes = validate.look(WORKBOOK)
+    if notes: print("\n".join(["Please look at these. They may be right:", *(f"  {n}" for n in notes), ""]))
+    print("\n".join(problems + [f"{total} rows, {approved} approved, {len(recordings)} recordings, {len(problems)} problems, {len(notes)} to look at"]))
     return bool(problems)
 
 
